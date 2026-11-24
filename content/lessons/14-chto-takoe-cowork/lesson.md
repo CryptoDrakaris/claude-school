@@ -22,7 +22,7 @@
 ## Что нужно
 
 - **Тариф Pro** – он у вас уже есть с блока 2. На Free Cowork нет.
-- **Приложение Claude для компьютера** на Windows, последняя версия. Скачать или обновить – на claude.com/download.
+- **Приложение Claude для компьютера** на Windows, последняя версия. Скачать или обновить – на claude.com/download. Нужна Windows 10 версии 2004 или новее, Windows 11 подходит. Свою версию можно узнать так: нажмите **Win + R**, введите `winver` и нажмите **Enter**. На более старой Windows новые версии приложения не установятся.
 - **Интернет** на всё время работы.
 
 Без приложения задачу можно поручить и на сайте claude.ai, и в телефоне. Но три вещи работают только через приложение для компьютера, и оно должно быть открыто:
@@ -98,4 +98,4 @@
 
 ---
 
-Проверено: 18.11.2026 – [начало работы с Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [чат и Cowork объединены](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude), [объявление от 16.09.2026](https://claude.com/blog/cowork-is-now-claude), [Cowork на компьютере, в браузере и телефоне](https://support.claude.com/en/articles/15520349), [Cowork в облаке](https://support.claude.com/en/articles/15811196-what-to-expect-with-claude-cowork-in-the-cloud), [безопасность Cowork](https://support.claude.com/en/articles/13364135-use-cowork-safely).
+Проверено: 18.11.2026 – [начало работы с Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [чат и Cowork объединены](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude), [объявление от 16.09.2026](https://claude.com/blog/cowork-is-now-claude), [Cowork на компьютере, в браузере и телефоне](https://support.claude.com/en/articles/15520349), [Cowork в облаке](https://support.claude.com/en/articles/15811196-what-to-expect-with-claude-cowork-in-the-cloud), [безопасность Cowork](https://support.claude.com/en/articles/13364135-use-cowork-safely), [журнал изменений приложения](https://claude.com/docs/cowork/changelog), 24.11.2026.
