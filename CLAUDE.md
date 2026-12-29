@@ -14,6 +14,7 @@
 - Маршрутизация через хэш: `#/`, `#/lesson/1`, `#/admin`, `#/profile` (`src/lib/router.ts`).
 - Supabase (бесплатный тариф): Auth (magic link), Postgres, RLS. Клиент – `src/lib/supabase.ts`.
 - Деплой: GitHub Actions → Pages при пуше в `main` (`.github/workflows/deploy.yml`).
+- Активность базы: `.github/workflows/keepalive.yml` четыре раза в сутки вызывает `check_invite`, чтобы Supabase не приостановил бесплатный проект. GitHub отключает расписание после 60 дней без коммитов – включить снова: Actions → «Активность базы» → Enable workflow.
 - Репозиторий публичный: в нём нет ответов на тесты и секретных ключей.
 - Уроки – Markdown в `content/lessons/NN-slug/`, не в базе.
 
